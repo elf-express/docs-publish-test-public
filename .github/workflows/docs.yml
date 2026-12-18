@@ -3,7 +3,6 @@ name: Publish documentation
 on:
   push:
     tags: ['v*']
-    branches: [tmp-non-tag]
   workflow_dispatch:
     inputs:
       tag:
