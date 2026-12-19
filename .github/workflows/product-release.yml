@@ -11,3 +11,18 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "$GITHUB_REF_NAME" -R "$GITHUB_REPOSITORY" --verify-tag --title "$GITHUB_REF_NAME" --notes "Fake product release for E-608"
+  image:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    env:
+      IMAGE: ghcr.io/elf-express/docs-publish-test-public:${{ github.ref_name }}
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - run: |
+          git clone --quiet --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY.git" src
+          printf 'FROM scratch\nCOPY README.md /\n' | docker buildx build --push --tag "$IMAGE" --file - src
+      - run: docker buildx imagetools inspect "$IMAGE"
