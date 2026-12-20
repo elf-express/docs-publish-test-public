@@ -1,0 +1,1 @@
+import{_ as o,o as t,c as a,a3 as r}from"./chunks/framework.DY8qkPJy.js";const u=JSON.parse('{"title":"概述","description":"","frontmatter":{},"headers":[],"relativePath":"overview.md","filePath":"overview.md"}'),c={name:"overview.md"};function d(i,e,l,s,_,n){return t(),a("div",null,[...e[0]||(e[0]=[r("",3)])])}const m=o(c,[["render",d]]);export{u as __pageData,m as default};
