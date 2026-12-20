@@ -1,6 +1,10 @@
 {
-  "latest": "v0.6.3",
+  "latest": "v0.6.4",
   "versions": [
+    {
+      "version": "v0.6.4",
+      "prerelease": false
+    },
     {
       "version": "v0.6.3",
       "prerelease": false
