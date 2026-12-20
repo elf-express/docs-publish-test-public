@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   docs:
-    uses: elf-express/elf-team-rules/.github/workflows/docs-publish.yml@release
+    uses: elf-express/elf-team-rules/.github/workflows/docs-publish.yml@fix/e-671-docs-publish-isolation
     with:
       project: 'docs-publish-test-public'
       name: 'docs-publish-test-public'
