@@ -1,0 +1,1 @@
+import{_ as a,o as t,c as i,a3 as r}from"./chunks/framework.DrajLEdH.js";const m=JSON.parse('{"title":"技術文件","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),l={name:"index.md"};function n(o,e,_,d,s,c){return t(),i("div",null,[...e[0]||(e[0]=[r("",2)])])}const f=a(l,[["render",n]]);export{m as __pageData,f as default};

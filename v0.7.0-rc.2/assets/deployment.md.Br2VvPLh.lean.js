@@ -1,0 +1,1 @@
+import{_ as o,o as a,c as t,a3 as d}from"./chunks/framework.DrajLEdH.js";const g=JSON.parse('{"title":"部署","description":"","frontmatter":{},"headers":[],"relativePath":"deployment.md","filePath":"deployment.md"}'),l={name:"deployment.md"};function c(r,e,i,s,n,p){return a(),t("div",null,[...e[0]||(e[0]=[d("",9)])])}const _=o(l,[["render",c]]);export{g as __pageData,_ as default};
