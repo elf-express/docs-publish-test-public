@@ -1,9 +1,13 @@
 {
-  "latest": "v0.6.4",
+  "latest": "v0.6.5",
   "versions": [
     {
       "version": "v0.7.0-rc.2",
       "prerelease": true
+    },
+    {
+      "version": "v0.6.5",
+      "prerelease": false
     },
     {
       "version": "v0.6.4",
